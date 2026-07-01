@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0090/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 阿彌陀經疏
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T37/T37n1759.xml
+    old_id: T37n1759
+hash: sha256:6df9b02db5858e54e010d50a6ea3f963f8e2669d9f8cee5b5bb789abde7daa20
